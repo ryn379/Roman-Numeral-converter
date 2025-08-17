@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Comic+Relief:wght@400;700&family=Condiment&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Delius+Swash+Caps&family=Fascinate+Inline&family=Griffy&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rouge+Script&family=Rubik+Moonrocks&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="heading">
+        <h1>Roman Numeral Converter</h1>
+    </div>
+    <div class="container">
+        <div id="choice">
+            <h2>Choose Conversion</h2>
+            <select name="Converter" id="converter">
+                <option selected value="Numeral to Roman">Numeral to Roman</option>
+                <option value="Roman to Numeral">Roman to Numeral</option>
+            </select>
+        </div>
+        <div id="inputs">
+            <h2>Enter</h2>
+            <input type="text" id="number">
+            <button id="convert-btn">Convert</button>
+        </div>
+        <p id="output"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

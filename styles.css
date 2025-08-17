@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: rgb(243, 238, 230);
+}
+body.dark-mode {
+    background-color: #121212;
+    color: #f0f0f0;
+}
+#heading{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3vw;
+    font-family: "Bungee Tint", sans-serif;
+}
+#heading h1{
+    font-size: 4vw;
+}
+.container{
+    margin-top: 3vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2vw;
+}
+#choice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1vw;
+    width: 100vw;
+    height: auto;
+}
+#choice h2,#inputs h2{
+    font-size: 2.5vw;
+    font-family: "Delius Swash Caps", cursive;
+    text-shadow: 1px 1px black;
+    font-style: italic;
+}
+#converter{
+    width: 14vw;
+    height: 3vw;
+    font-size: 3.5vw;
+}
+#inputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 5vw;
+    gap: 1.5vw;  
+}
+#number{
+    width: 14vw;
+    height: 2vw;
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 5px 5px black;
+    font-size: 1.1vw;
+}
+#convert-btn{
+    width: 7vw;
+    height: 2vw;
+    border-radius: 10px;
+    box-shadow: 5px 5px black;
+    font-size: 1.2vw;
+    font-family: "Comic Relief", system-ui;
+    background-color: rgb(243, 238, 230);
+    border: 2px solid black;
+}
+#output{
+    font-size: 2vw;
+    font-family: "Yrsa", serif;
+    margin-top: 2vw;
+}
+@media only screen and (max-width: 768px) {
+    #heading h1 {
+        font-size: 8vw;
+    }
+
+    #choice h2, #inputs h2 {
+        font-size: 5vw;
+    }
+
+    #converter {
+        width: 60vw;
+        height: 8vw;
+        font-size: 4vw;
+    }
+
+    #number {
+        width: 60vw;
+        height: 6vw;
+        font-size: 3vw;
+    }
+
+    #convert-btn {
+        width: 40vw;
+        height: 7vw;
+        font-size: 3vw;
+    }
+
+    #output {
+        font-size: 4vw;
+    }
+
+    .container, #choice, #inputs {
+        gap: 4vw;
+    }
+}
